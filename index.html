@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abacus Mental Arithmetic Teacher</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .hero-bg {
+      background: linear-gradient(
+          rgba(10, 25, 47, 0.75),
+          rgba(10, 25, 47, 0.75)
+        ),
+        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1600&auto=format&fit=crop')
+          center/cover no-repeat;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-[#0A192F] text-white shadow-lg fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-[#8EF6D2]">
+        Abacus Academy
+      </h1>
+
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#home" class="hover:text-[#8EF6D2] transition">Utama</a>
+        <a href="#features" class="hover:text-[#8EF6D2] transition">Kelebihan</a>
+        <a href="#about" class="hover:text-[#8EF6D2] transition">Tentang Saya</a>
+        <a href="#contact" class="hover:text-[#8EF6D2] transition">Hubungi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section
+    id="home"
+    class="hero-bg min-h-screen flex items-center justify-center text-center text-white px-6"
+  >
+    <div class="max-w-4xl">
+      <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        Unlocking Your Child's Hidden Potential
+      </h2>
+
+      <p class="text-lg md:text-2xl text-gray-200 mb-8">
+        Membina Fokus, Kepantasan & Keyakinan Anak<br />
+        <span class="text-[#8EF6D2]">
+          Building Focus, Speed & Confidence
+        </span>
+      </p>
+
+      <a
+        href="#contact"
+        class="bg-[#8EF6D2] text-[#0A192F] px-8 py-4 rounded-full font-bold hover:scale-105 transition duration-300 shadow-xl"
+      >
+        Sertai Kelas / Join Classes
+      </a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h3 class="text-4xl font-bold text-[#0A192F] mb-4">
+          Kelebihan Program
+        </h3>
+        <p class="text-gray-600 text-lg">
+          Benefits of Mental Arithmetic Training
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Feature 1 -->
+        <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+          <div class="text-5xl mb-5">🎯</div>
+
+          <h4 class="text-2xl font-bold text-[#0A192F] mb-3">
+            Fokus & Konsentrasi
+          </h4>
+
+          <p class="text-gray-600 mb-2">
+            Meningkatkan daya fokus dan disiplin anak.
+          </p>
+
+          <p class="text-sm text-[#0A192F] font-medium">
+            Improve concentration and attention span.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+          <div class="text-5xl mb-5">⚡</div>
+
+          <h4 class="text-2xl font-bold text-[#0A192F] mb-3">
+            Kelajuan Pengiraan
+          </h4>
+
+          <p class="text-gray-600 mb-2">
+            Mengira dengan pantas dan tepat tanpa kalkulator.
+          </p>
+
+          <p class="text-sm text-[#0A192F] font-medium">
+            Faster and more accurate calculations.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+          <div class="text-5xl mb-5">🧠</div>
+
+          <h4 class="text-2xl font-bold text-[#0A192F] mb-3">
+            Perkembangan Otak
+          </h4>
+
+          <p class="text-gray-600 mb-2">
+            Merangsang perkembangan otak kiri dan kanan.
+          </p>
+
+          <p class="text-sm text-[#0A192F] font-medium">
+            Develop both left and right brain abilities.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <img
+          src="https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200&auto=format&fit=crop"
+          alt="Teacher"
+          class="rounded-3xl shadow-2xl w-full object-cover"
+        />
+      </div>
+
+      <div>
+        <h3 class="text-4xl font-bold text-[#0A192F] mb-6">
+          Tentang Saya
+        </h3>
+
+        <p class="text-gray-700 text-lg leading-relaxed mb-5">
+          Saya seorang guru珠心算 (Mental Arithmetic) yang berdedikasi membantu
+          kanak-kanak meningkatkan keyakinan, fokus dan kemahiran matematik
+          melalui teknik abakus moden.
+        </p>
+
+        <p class="text-gray-700 text-lg leading-relaxed mb-5">
+          I am a passionate abacus and mental arithmetic teacher dedicated to
+          helping children unlock their full learning potential through fun and
+          effective techniques.
+        </p>
+
+        <div class="flex gap-4 mt-8">
+          <div class="bg-[#0A192F] text-white px-6 py-4 rounded-2xl shadow">
+            <h4 class="text-2xl font-bold">5+</h4>
+            <p class="text-sm">Tahun Pengalaman</p>
+          </div>
+
+          <div class="bg-[#8EF6D2] text-[#0A192F] px-6 py-4 rounded-2xl shadow">
+            <h4 class="text-2xl font-bold">300+</h4>
+            <p class="text-sm">Pelajar</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-[#0A192F] text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+
+      <h3 class="text-4xl font-bold mb-6">
+        Hubungi Saya
+      </h3>
+
+      <p class="text-lg text-gray-300 mb-10">
+        Daftar kelas percubaan hari ini.<br />
+        Contact me for trial classes and enquiries.
+      </p>
+
+      <a
+        href="https://wa.me/60123456789"
+        target="_blank"
+        class="inline-flex items-center gap-3 bg-[#8EF6D2] text-[#0A192F] px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition duration-300 shadow-2xl"
+      >
+        💬 WhatsApp Sekarang
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#071426] text-gray-400 py-6 text-center text-sm">
+    © 2026 Abacus Academy. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
